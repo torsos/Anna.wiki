@@ -20,7 +20,10 @@
 * In the slope function the output was opening up with streaks. 
 2. **Solutions:**
 * Used stackflow website found that os.walk and shutli fixed the problem. 
-* 
+* Used stackflow website 
+* I was using the wrong geoprocessing tool. I ran the ExtractbyMask tool and worked correctly. 
+* From my research I have found that there isn't an arcpy function to stretch the hillshade so the user will have to stretch it inside ArcMap. To correct the streaks I applied a Bilinear resampling during the project raster function. 
+* The bilinear resampling applied during the project raster function corrected the issue. 
 
 
 **ASSUMPTIONS**
