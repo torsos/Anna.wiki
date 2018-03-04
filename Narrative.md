@@ -2,14 +2,14 @@
    Elevation Processing
 
 **DESCRIPTION:**
-1. Problem Statement: The script/tool will use define projection, project raster, spatial analyst's extract by mask, hillshade, slope geoprocessing tools to accomplish task. 
+1. Problem Statement: The script will use define projection, project raster, spatial analyst's extract by mask, hillshade, slope geoprocessing tools to accomplish task. 
 2. Product objective and specifications:
 3. Input and output datasets: **Input:** Elevation file and a polygon shapefile.  **Output:** A raster projected to NAD 983 UTM Zone 12N, a raster subsetted by the polygon shapefile, a hillshade, and a slope. 
 4. Deliverables: Script name: Elevation Processing.py / Data: Raster file: foxlake (Esri Grid format) and AO.shp. 
 
 
 **PROFESSIONAL OBJECTIVES:**
-1. This script/tool can replace several steps of applying geoprocessing tools to a raster with only one step. This will reduce error in output datsets. 
+1. This script can replace several steps of applying geoprocessing tools to a raster with only one step. This will reduce error in output datsets. 
 
 **CONSTRAINTS AND FUTURE ENHANCEMENT:**
 1. **Issues:**
